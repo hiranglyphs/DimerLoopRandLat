@@ -32,7 +32,7 @@ def job(a):
         nd, S2, S4, lm, steps = s[i:i + 40000].T; E = np.exp(delta[None, :] * (nd - nbar)[:, None])
         T = T + E.T @ np.stack([np.ones(len(nd)), S2, S2 ** 2, S4, steps, lm, nd, nd ** 2], 1)
     M = T[:, 1:] / T[:, :1]; x = ag.analyse_series(s, np.log(w0), [Qstar], defns=('Q',))[f'Q{Qstar:.3f}']; st = geom.geometry_stats(k); tmp = f'{path}.{os.getpid()}.npz'
-    np.savez_compressed(tmp, g=g, run=run, var_k=st['var_k'], third_moment_k=st['m3'], sd_nd=sd, Q2_tilde=(M[:, 1] - M[:, 2]) / M[:, 0] ** 2, l_max=M[:, 4], chi=M[:, 3] / K,
+    np.savez_compressed(tmp, g=g, run=run, var_k=st['var_k'], third_moment_k=st['m3'], sd_nd=sd, Q2_tilde=(M[:, 1] - M[:, 2]) / M[:, 0] ** 2, S2_per_N=M[:, 0] / N, l_max=M[:, 4], chi=M[:, 3] / K,
                         C=(M[:, 6] - M[:, 5] ** 2) / N, ln_wc=x['x'], ln_wc_err=x['eps'], tau_nd=ag.tau_int(s[:, 0]) * K, tau_S2=ag.tau_int(s[:, 1]) * K)
     os.replace(tmp, path); return path
 
@@ -64,7 +64,7 @@ def collect(lattice, N, s, jobs):
     if not gs: return None
     o = dict(N=N, L=lattices.linear_size(lattice, N), graph=np.array(gs), **s)
     for k in ('var_k', 'third_moment_k'): o[k] = np.array([float(D[g, 0][k]) for g in gs])
-    for k in ('sd_nd', 'ln_wc', 'ln_wc_err', 'tau_nd', 'tau_S2', 'Q2_tilde', 'l_max', 'chi', 'C'): o[k] = np.array([[D[g, r][k] for r in (0, 1)] for g in gs])
+    for k in ('sd_nd', 'ln_wc', 'ln_wc_err', 'tau_nd', 'tau_S2', 'Q2_tilde', 'S2_per_N', 'l_max', 'chi', 'C'): o[k] = np.array([[D[g, r][k] for r in (0, 1)] for g in gs])
     return o
 
 

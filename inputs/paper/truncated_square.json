@@ -1,5 +1,5 @@
 {
- "comment": "Table II and Fig. S4: truncated square lattice, wide scan and long runs close to the crossing.",
+ "comment": "Table II and Fig. S5: truncated square lattice, wide scan and long runs close to the crossing.",
  "mode": "scan",
  "quantities": ["Q2"],
  "analysis": ["crossings"],
@@ -24,6 +24,7 @@
    "worms_between_measurements": 30
   },
   {
+   "scan": "close",
    "lattices": ["truncated_square"],
    "sizes": [16, 24, 32, 48, 64, 96, 128, 192, 256],
    "samples": 36,

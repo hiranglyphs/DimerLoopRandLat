@@ -1,5 +1,5 @@
 {
- "comment": "Fig. 5 (right), Fig. 6, Figs. S1 and S2 and the exponents of Table I: 1024 graphs per size and two runs per graph.",
+ "comment": "Fig. 5 (right), Fig. 6, Figs. S2 and S3 and the exponents of Table I: 1024 graphs per size and two runs per graph.",
  "mode": "graphs",
  "lattices": ["delaunay", "voronoi"],
  "sites": {

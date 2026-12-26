@@ -1,5 +1,5 @@
 {
- "comment": "Table II and Figs. S3 and S4: the five Archimedean lattices with triangles.",
+ "comment": "Table II and Figs. S4 and S5: the five Archimedean lattices with triangles.",
  "mode": "scan",
  "quantities": ["Q2"],
  "analysis": ["crossings"],

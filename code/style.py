@@ -9,6 +9,8 @@ BASE = {'font.family': 'serif', 'font.serif': ['Computer Modern Roman', 'DejaVu 
         'lines.markersize': 3, 'lines.markeredgewidth': 0.8, 'errorbar.capsize': 2.0}
 SMALL = {'lines.marker': 'None', 'errorbar.capsize': 0, 'figure.constrained_layout.use': False, 'legend.framealpha': 0.8, 'legend.edgecolor': '0.8', 'figure.figsize': (5.62, 3.62)}
 FONT12 = {**SMALL, 'font.size': 12, 'axes.labelsize': 12, 'xtick.labelsize': 12, 'ytick.labelsize': 12, 'legend.fontsize': 12}
+FONT14 = {**SMALL, 'legend.fontsize': 12}
+ARCH = {**SMALL, 'font.size': 9, 'axes.labelsize': 10, 'legend.fontsize': 8.5, 'xtick.labelsize': 8.5, 'ytick.labelsize': 8.5, 'axes.linewidth': 0.7}
 _tex = None
 
 
