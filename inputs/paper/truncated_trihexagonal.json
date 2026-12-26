@@ -1,0 +1,45 @@
+{
+ "comment": "Fig. S4: truncated trihexagonal lattice.",
+ "mode": "scan",
+ "quantities": ["Q2"],
+ "analysis": [],
+ "output_directory": "output/paper_truncated_trihexagonal",
+ "runs": [
+  {
+   "lattices": ["truncated_trihexagonal"],
+   "sizes": [8, 12, 16, 24, 32],
+   "samples": 8,
+   "w": [0.8, 1.0, 1.2, 1.4, 1.6, 1.8, 2.0, 2.2, 2.4, 2.6, 2.8, 3.0, 3.2, 3.4, 3.6, 3.8, 4.0, 4.2, 4.4],
+   "measurements": 500,
+   "equilibration_worms": {"8": 20000, "12": 20000, "16": 20000, "24": 50000, "32": 100000},
+   "worms_between_measurements": {"8": 50, "12": 100, "16": 200, "24": 500, "32": 1000}
+  },
+  {
+   "lattices": ["truncated_trihexagonal"],
+   "sizes": [48, 64],
+   "samples": 8,
+   "w": [0.8, 1.0, 1.2, 1.4, 1.6, 1.8, 2.0, 2.2, 2.4, 2.6, 2.8, 3.0, 3.2, 3.4, 3.6, 3.8, 4.0, 4.2, 4.4],
+   "measurements": 500,
+   "equilibration_worms": 400000,
+   "worms_between_measurements": 4000
+  },
+  {
+   "lattices": ["truncated_trihexagonal"],
+   "sizes": [24, 32, 48, 64],
+   "samples": 8,
+   "w": [0.05, 0.0775, 0.105, 0.1325, 0.16, 0.1875, 0.215, 0.2425, 0.27, 0.2975, 0.325, 0.3525, 0.38, 0.4075, 0.435, 0.4625, 0.49, 0.5175, 0.545, 0.5725, 0.6],
+   "measurements": 1000,
+   "equilibration_worms": {"24": 50000, "32": 100000, "48": 400000, "64": 400000},
+   "worms_between_measurements": {"24": 500, "32": 1000, "48": 4000, "64": 4000}
+  },
+  {
+   "lattices": ["truncated_trihexagonal"],
+   "sizes": [8, 12, 16],
+   "samples": 8,
+   "w": [0.05, 0.0775, 0.105, 0.1325, 0.16, 0.1875, 0.215, 0.2425, 0.27, 0.2975, 0.325, 0.3525, 0.38, 0.4075, 0.435, 0.4625, 0.49, 0.5175, 0.545, 0.5725, 0.6],
+   "measurements": {"8": 35000, "12": 30000, "16": 20000},
+   "equilibration_worms": 20000,
+   "worms_between_measurements": {"8": 50, "12": 100, "16": 200}
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "comment": "Critical fugacity of single random graphs, its spread and the exponents, for small sizes and few graphs.",
+ "mode": "graphs",
+ "lattices": ["delaunay", "voronoi"],
+ "sites": [256, 576, 1024, 2304],
+ "graphs": 48,
+ "measurements": 16000,
+ "equilibration_worms": 5000,
+ "fit_from_sites": 256,
+ "quantities": ["crossings", "inverse_nu", "l_max", "chi", "C", "spread", "correlation", "slope", "ratio"],
+ "output_directory": "output/quick_graphs"
+}

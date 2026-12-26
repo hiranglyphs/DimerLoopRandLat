@@ -1,0 +1,36 @@
+{
+ "comment": "Table II and Fig. S4: truncated square lattice, wide scan and long runs close to the crossing.",
+ "mode": "scan",
+ "quantities": ["Q2"],
+ "analysis": ["crossings"],
+ "output_directory": "output/paper_truncated_square",
+ "runs": [
+  {
+   "lattices": ["truncated_square"],
+   "sizes": [16, 24, 32, 48, 64, 96, 128, 192],
+   "samples": 16,
+   "w": [0.3, 0.325, 0.35, 0.375, 0.4, 0.425, 0.45, 0.475, 0.5, 0.525, 0.55, 0.575, 0.6, 0.625, 0.65, 0.675, 0.7],
+   "measurements": 4000,
+   "equilibration_worms": {"16": 20000, "24": 20000, "32": 20000, "48": 30000, "64": 40000, "96": 50000, "128": 60000, "192": 80000},
+   "worms_between_measurements": {"16": 20, "24": 30, "32": 50, "48": 80, "64": 120, "96": 200, "128": 300, "192": 450}
+  },
+  {
+   "lattices": ["truncated_square"],
+   "sizes": [256],
+   "samples": 16,
+   "w": [0.3, 0.325, 0.35, 0.375, 0.4, 0.425, 0.45, 0.475, 0.5, 0.625, 0.65, 0.675, 0.7],
+   "measurements": 9000,
+   "equilibration_worms": 20000,
+   "worms_between_measurements": 30
+  },
+  {
+   "lattices": ["truncated_square"],
+   "sizes": [16, 24, 32, 48, 64, 96, 128, 192, 256],
+   "samples": 36,
+   "w": [0.51, 0.52, 0.53, 0.54, 0.55, 0.56, 0.57, 0.58, 0.59, 0.6, 0.61],
+   "measurements": {"16": 45000, "24": 45000, "32": 45000, "48": 45000, "64": 45000, "96": 34000, "128": 28000, "192": 28000, "256": 16000},
+   "equilibration_worms": 20000,
+   "worms_between_measurements": {"16": 20, "24": 20, "32": 20, "48": 20, "64": 20, "96": 25, "128": 30, "192": 30, "256": 30}
+  }
+ ]
+}

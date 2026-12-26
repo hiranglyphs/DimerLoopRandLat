@@ -1,0 +1,35 @@
+{
+ "comment": "Check: the four lattices with known critical fugacity.",
+ "mode": "scan",
+ "lattices": ["square", "honeycomb", "triangular", "kagome"],
+ "sizes": [12, 24, 48],
+ "samples": 20,
+ "w": {
+  "square": {
+   "min": 1.95,
+   "max": 2.05,
+   "points": 9
+  },
+  "honeycomb": {
+   "min": 1.49,
+   "max": 1.57,
+   "points": 9
+  },
+  "triangular": {
+   "min": 2.93,
+   "max": 3.07,
+   "points": 9
+  },
+  "kagome": {
+   "min": 1.89,
+   "max": 1.97,
+   "points": 9
+  }
+ },
+ "measurements": 3000,
+ "equilibration_worms": 5000,
+ "worms_between_measurements": {"12": 20, "24": 30, "48": 60},
+ "quantities": ["Q2"],
+ "analysis": ["crossings"],
+ "output_directory": "output/regular_lattices"
+}

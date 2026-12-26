@@ -1,0 +1,15 @@
+{
+ "comment": "Fig. 5 (left): fluctuations of the coordination number of random Delaunay triangulations.",
+ "mode": "lattice_fluctuations",
+ "blocks": {
+  "box": 1024,
+  "sides": [4, 8, 16, 32, 64, 128, 256],
+  "triangulations": 64
+ },
+ "samples": {
+  "sizes": [16, 24, 32, 48, 64, 96, 128, 192, 256, 384, 512],
+  "number": {"16": 4000, "24": 4000, "32": 4000, "48": 4000, "64": 4000, "96": 4000, "128": 4000, "192": 1600, "256": 1600, "384": 1600, "512": 1600}
+ },
+ "quantities": ["k-6", "(k-6)^2", "var_k"],
+ "output_directory": "output/paper_lattice_fluctuations"
+}

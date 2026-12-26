@@ -1,0 +1,29 @@
+{
+ "comment": "Q2(w) on both random lattices for small sizes, with the crossings and the collapse.",
+ "mode": "scan",
+ "lattices": ["delaunay", "voronoi"],
+ "sizes": [8, 12, 16, 24],
+ "samples": 32,
+ "w": {
+  "delaunay": {
+   "min": 2.6,
+   "max": 3.2,
+   "points": 13
+  },
+  "voronoi": {
+   "min": 1.38,
+   "max": 1.62,
+   "points": 13
+  }
+ },
+ "measurements": 1000,
+ "equilibration_worms": 1000,
+ "worms_between_measurements": 20,
+ "quantities": ["Q2", "Q2_tilde", "dimer_fraction", "l_max", "chi", "C"],
+ "analysis": ["crossings", "collapse"],
+ "collapse": {
+  "min_size": 8,
+  "window": 0.08
+ },
+ "output_directory": "output/quick_scan"
+}

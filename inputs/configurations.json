@@ -1,0 +1,10 @@
+{
+ "comment": "Drawings of typical configurations and of their line graphs.",
+ "mode": "configurations",
+ "lattices": ["delaunay", "voronoi", "honeycomb", "snub_square"],
+ "sizes": {"delaunay": 6, "voronoi": 5, "honeycomb": 6, "snub_square": 3},
+ "graph_numbers": 0,
+ "w": {"delaunay": 2.87, "voronoi": 1.5, "honeycomb": 1.53, "snub_square": 2.49},
+ "quantities": ["configuration", "line_graph"],
+ "output_directory": "output/configurations"
+}

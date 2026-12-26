@@ -1,0 +1,8 @@
+{
+ "comment": "Fluctuations of the coordination number of Delaunay triangulations, short version.",
+ "mode": "lattice_fluctuations",
+ "blocks": {"box": 512, "sides": [4, 8, 16, 32, 64], "triangulations": 16},
+ "samples": {"sizes": [16, 32, 64, 128], "number": 400},
+ "quantities": ["k-6", "(k-6)^2", "var_k"],
+ "output_directory": "output/quick_lattice_fluctuations"
+}
