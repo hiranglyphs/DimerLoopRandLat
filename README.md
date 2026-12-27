@@ -49,6 +49,8 @@ An interrupted calculation continues where it stopped when the same command is g
 
 Tables S3 and S7 list run lengths, which are also in the input files.
 
+**The model at w = 0** (Supplementary Sec. S5). The worm algorithm of the paper needs w > 0. At w = 0 a separate program samples the dimer covering formed by the empty bonds of a bipartite lattice with three bonds per site: `python code/pure_loops.py` gives the two values of Q2 quoted for the truncated trihexagonal lattice, in about a minute on a desktop computer.
+
 **From a new simulation to the figures of the paper.** The results of the files in `inputs/paper/` can be put into the same figures:
 
 ```
@@ -152,7 +154,7 @@ The errors of the quick exponents are statistical only and do not contain the un
 
 ## Differences from the simulations of the paper
 
-- The scans of Q2(w) on random and Archimedean lattices in the paper were made with a separate program for the same algorithm. Here all modes use `code/worm.c`. The results agree within the errors, and not digit by digit.
+- The scans of Q2(w) on random and Archimedean lattices in the paper were made with a separate program for the same algorithm. Here all modes of `run.py` use `code/worm.c`. The results agree within the errors, and not digit by digit.
 - Some run lengths of the paper were set by measured autocorrelation times. The files in `inputs/paper/` contain fixed numbers of similar size instead.
 - The figures made by `run.py` show the same quantities as the figures of the paper, in a simpler layout. `plotting/` makes the figures of the paper.
 
