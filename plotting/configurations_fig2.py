@@ -100,7 +100,8 @@ def draw_line_graph(ax, cfg):
     shifts = [(i * box[0], j * box[1]) for i in (-1, 0, 1) for j in (-1, 0, 1)]
     allsegs = np.concatenate([segs + np.array(s) for s in shifts])
     cols = [sc[o] for _ in shifts for o in owner]
-    ax.add_collection(LineCollection(allsegs, colors=cols, linewidths=1.4, zorder=1))
+    lw = 2.8 if g["degree"].max() == 3 else 1.4   # the sparse Voronoi line graph needs thicker lines
+    ax.add_collection(LineCollection(allsegs, colors=cols, linewidths=lw, zorder=1))
     for state in (0, 1, 2):
         m = mid[cfg.es == state]
         for s in shifts:
