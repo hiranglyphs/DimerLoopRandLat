@@ -22,7 +22,7 @@ def model(folder, out):
                     if q == s: ax.plot(*x[[a, b]].T, color=color, lw=lw, solid_capstyle=cap, zorder=1 + s)
             ax.scatter(*x.T, s=9, color='black', lw=0.6, zorder=5)
         else:
-            for a, b, _ in B: ax.plot(*x[[a, b]].T, color='0.7', lw=0.5, ls=(0, (2.5, 2)), zorder=1)
+            for a, b, _ in B: ax.plot(*x[[a, b]].T, color='0.6', lw=0.75, ls=(0, (2.5, 2)), zorder=1)
             for p, q in combinations(range(len(B)), 2):
                 if set(B[p][:2]) & set(B[q][:2]): ax.plot(*mid[[p, q]].T, color='0.3', lw=1.3, zorder=2)
             for s, color, edge in ((0, 'white', '0.3'), (1, ORANGE, 'black'), (2, BLUE, 'black')): ax.scatter(*mid[state == s].T, s=34, color=color, edgecolor=edge, lw=0.45, zorder=4)
