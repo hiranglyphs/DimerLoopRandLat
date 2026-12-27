@@ -23,7 +23,7 @@ def setup_axes(ax, box, margin=0.2):
     ax.fill([cx - big, cx + big, cx + big, cx - big, cx - big, 0, 0, box[0], box[0], 0],
             [cy - big, cy - big, cy + big, cy + big, cy - big, 0, box[1], box[1], 0, 0],
             color="white", alpha=0.6, lw=0, zorder=8)
-    ax.plot([0, box[0], box[0], 0, 0], [0, 0, box[1], box[1], 0], "k:", lw=1.8, zorder=9)
+    ax.plot([0, box[0], box[0], 0, 0], [0, 0, box[1], box[1], 0], "k:", lw=4.0, zorder=9)
     ax.set_xlim(cx - hx, cx + hx)
     ax.set_ylim(cy - hy, cy + hy)
     ax.set_aspect("equal")
